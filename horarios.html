@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horarios | Club Deportivo</title>
+  <meta name="description" content="Sitio web básico de club deportivo: entrenamientos, horarios, equipos, blog y contacto.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <img src="assets/logo.svg" alt="Logo del Club Deportivo">
+      <span>Club Deportivo</span>
+    </a>
+    <nav class="primary-nav" role="navigation" aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Entrenamientos</a></li>
+        <li><a href="horarios.html" aria-current="page">Horarios</a></li>
+        <li><a href="equipos.html">Equipos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="main" role="main">
+
+<section class="card">
+  <h2>Horarios de Entrenamiento</h2>
+  <div class="table-wrap">
+    <table aria-describedby="nota-horarios">
+      <thead>
+        <tr><th>Categoría</th><th>Lun</th><th>Mié</th><th>Vie</th><th>Sede</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>U9</td><td>4:00–5:15 p.m.</td><td>4:00–5:15 p.m.</td><td>—</td><td>Sede Norte</td></tr>
+        <tr><td>U13</td><td>5:30–7:00 p.m.</td><td>—</td><td>5:30–7:00 p.m.</td><td>Sintética Central</td></tr>
+        <tr><td>Mayores</td><td>7:15–9:00 p.m.</td><td>7:15–9:00 p.m.</td><td>7:15–9:00 p.m.</td><td>Estadio Auxiliar</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p id="nota-horarios" class="small">*Los horarios pueden ajustarse por clima o torneos.</p>
+</section>
+<section id="partidos" class="card" style="margin-top:18px;">
+  <h2>Calendario de Partidos</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Fecha</th><th>Categoría</th><th>Rival</th><th>Escenario</th><th>Hora</th></tr></thead>
+      <tbody>
+        <tr><td>12/10/2025</td><td>U13</td><td>Atl. Juvenil</td><td>Cancha La 72</td><td>3:00 p.m.</td></tr>
+        <tr><td>19/10/2025</td><td>Mayores</td><td>F.C. Centro</td><td>Estadio Aux.</td><td>6:30 p.m.</td></tr>
+        <tr><td>26/10/2025</td><td>U9</td><td>Academia Norte</td><td>Sede Norte</td><td>9:00 a.m.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <span class="small">© 2025 Club Deportivo — Sitio básico para práctica con CMS</span>
+    <span class="small">Accesible · Responsive · SEO básico</span>
+  </div>
+</footer>
+</body>
+</html>
